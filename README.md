@@ -1,5 +1,9 @@
 # @dharayush7/fireclass-ssr
 
+[![npm version](https://img.shields.io/npm/v/@dharayush7/fireclass-ssr.svg)](https://www.npmjs.com/package/@dharayush7/fireclass-ssr)
+[![license](https://img.shields.io/npm/l/@dharayush7/fireclass-ssr.svg)](./LICENSE)
+[![types](https://img.shields.io/npm/types/@dharayush7/fireclass-ssr.svg)](https://www.npmjs.com/package/@dharayush7/fireclass-ssr)
+
 Type-safe Firestore models for **Next.js (App Router)**, powered by
 `firebase-admin`. The Next.js runtime of the
 [Fireclass](https://fireclass.ayushdhar.com) suite — it builds on

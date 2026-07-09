@@ -1,6 +1,6 @@
 {
   "name": "@dharayush7/fireclass-ssr",
-  "version": "2.0.0",
+  "version": "2.0.8",
   "description": "Type-safe Firestore models for Next.js (App Router): server-only firebase-admin models, a memoized admin singleton, and an RSC serialization bridge. The Next.js runtime of the Fireclass suite.",
   "license": "MIT",
   "author": {

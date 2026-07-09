@@ -3,10 +3,10 @@
 All notable changes to `@dharayush7/fireclass-ssr`. Adheres to
 [Keep a Changelog](https://keepachangelog.com) and [Semantic Versioning](https://semver.org).
 
-## [2.0.0] - 2026-07-09
+## [2.0.8] - 2026-07-09
 
-First release of the Fireclass suite's Next.js runtime, building on
-`@dharayush7/fireclass-js`.
+First public release of the Fireclass suite's Next.js runtime, building on
+`@dharayush7/fireclass-js` `^2.0.8`.
 
 ### Added
 
