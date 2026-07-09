@@ -2,3 +2,7 @@ allowBuilds:
   '@firebase/util': true
   protobufjs: true
   sharp: true
+minimumReleaseAgeExclude:
+  - '@dharayush7/fireclass-core@2.0.8'
+  - '@dharayush7/fireclass-js@2.0.8'
+  - '@dharayush7/fireclass-ssr@2.0.8'

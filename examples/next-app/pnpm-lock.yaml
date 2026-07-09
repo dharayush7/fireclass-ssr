@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@dharayush7/fireclass-ssr':
-        specifier: link:../..
-        version: link:../..
+        specifier: ^2.0.8
+        version: 2.0.8(class-transformer@0.5.1)(class-validator@0.14.4)(firebase-admin@13.10.0)(next@15.5.20(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       class-transformer:
         specifier: ^0.5.1
         version: 0.5.1
@@ -50,6 +50,30 @@ importers:
         version: 5.9.3
 
 packages:
+
+  '@dharayush7/fireclass-core@2.0.8':
+    resolution: {integrity: sha512-u7x8K3bp0UWX0hm5KiWZjSX+mIrNyRuSFincjDceRhSRFy/wauexKYd9J3D/nbz5ZWjtxLZGIjvcJKWIgerrjw==}
+    peerDependencies:
+      class-transformer: ^0.5.0
+      class-validator: ^0.14.0
+
+  '@dharayush7/fireclass-js@2.0.8':
+    resolution: {integrity: sha512-ZrVITvvuxjKkVcPcmG3xnby+QjyvC0cHDjAa2p/zWMJA11RbS2wA1MicyFKyTXbILdj2LyZ8VTxhIBYlGjn1Uw==}
+    peerDependencies:
+      class-transformer: ^0.5.0
+      class-validator: ^0.14.0
+      firebase-admin: ^12.0.0 || ^13.0.0
+
+  '@dharayush7/fireclass-ssr@2.0.8':
+    resolution: {integrity: sha512-wqmtaHYW9MKB44wNwl9YH/BXGn3QkuTWalzjfwxbm1pANaxPOx4znl/4zJswhu6wVcK7IpBT/YDoID4ZWdIyeQ==}
+    peerDependencies:
+      class-transformer: ^0.5.0
+      class-validator: ^0.14.0
+      firebase-admin: ^12.0.0 || ^13.0.0
+      next: ^13.4.0 || ^14.0.0 || ^15.0.0
+    peerDependenciesMeta:
+      next:
+        optional: true
 
   '@emnapi/runtime@1.11.2':
     resolution: {integrity: sha512-kyOl3X0DuTiT1h2ft8r2fYO8JYtU9a9Xis/zBSiGArNaagCOWx90N1k2wxp18czFDH+OgcWGb5ZP/XMt3dcyPA==}
@@ -1019,6 +1043,28 @@ packages:
     engines: {node: '>=10'}
 
 snapshots:
+
+  '@dharayush7/fireclass-core@2.0.8(class-transformer@0.5.1)(class-validator@0.14.4)':
+    dependencies:
+      class-transformer: 0.5.1
+      class-validator: 0.14.4
+
+  '@dharayush7/fireclass-js@2.0.8(class-transformer@0.5.1)(class-validator@0.14.4)(firebase-admin@13.10.0)':
+    dependencies:
+      '@dharayush7/fireclass-core': 2.0.8(class-transformer@0.5.1)(class-validator@0.14.4)
+      class-transformer: 0.5.1
+      class-validator: 0.14.4
+      firebase-admin: 13.10.0
+
+  '@dharayush7/fireclass-ssr@2.0.8(class-transformer@0.5.1)(class-validator@0.14.4)(firebase-admin@13.10.0)(next@15.5.20(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+    dependencies:
+      '@dharayush7/fireclass-js': 2.0.8(class-transformer@0.5.1)(class-validator@0.14.4)(firebase-admin@13.10.0)
+      class-transformer: 0.5.1
+      class-validator: 0.14.4
+      firebase-admin: 13.10.0
+      server-only: 0.0.1
+    optionalDependencies:
+      next: 15.5.20(@opentelemetry/api@1.9.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
   '@emnapi/runtime@1.11.2':
     dependencies:
