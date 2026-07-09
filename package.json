@@ -59,7 +59,7 @@
     "prepublishOnly": "npm run typecheck && npm run test && npm run build"
   },
   "dependencies": {
-    "@dharayush7/fireclass-js": "link:../fireclass-js",
+    "@dharayush7/fireclass-js": "^2.0.8",
     "server-only": "^0.0.1"
   },
   "peerDependencies": {
