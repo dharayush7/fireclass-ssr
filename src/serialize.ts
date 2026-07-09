@@ -63,16 +63,16 @@ export function serializeList<T extends object>(models: T[]): Serialized<T>[] {
  * post.createdAt instanceof Date; // true
  * ```
  */
-export function reviveDates<T extends Record<string, unknown>>(
+export function reviveDates<T extends Record<string, unknown>, K extends keyof T>(
   obj: T,
-  dateKeys: (keyof T)[],
-): T {
-  const out = { ...obj };
+  dateKeys: K[],
+): Omit<T, K> & Record<K, Date> {
+  const out = { ...obj } as Record<string, unknown>;
   for (const key of dateKeys) {
-    const value = out[key];
+    const value = out[key as string];
     if (typeof value === "string") {
-      out[key] = new Date(value) as T[keyof T];
+      out[key as string] = new Date(value);
     }
   }
-  return out;
+  return out as Omit<T, K> & Record<K, Date>;
 }
