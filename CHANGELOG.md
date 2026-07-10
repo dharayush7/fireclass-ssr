@@ -3,6 +3,29 @@
 All notable changes to `@dharayush7/fireclass-ssr`. Adheres to
 [Keep a Changelog](https://keepachangelog.com) and [Semantic Versioning](https://semver.org).
 
+## [2.0.9] - 2026-07-10
+
+### Documentation
+
+- Rebuilt the README from the website Next.js setup, SSR API, and App Router
+  guide.
+- Added credential precedence, memoized initialization, server-only model
+  setup, Server Component reads, client-safe serialization, date revival, and
+  Server Action examples.
+- Clarified root versus client entry points and removed npm, license, and type
+  shield badges.
+
+### Changed
+
+- Expanded npm discovery metadata for Next.js App Router, Firebase Admin, React
+  Server Components, Server Actions, serialization, and Firestore ODM searches.
+- Linked the npm homepage directly to the SSR API and included release
+  documentation in the package contents.
+
+### Compatibility
+
+- No runtime API or behavior changed in this release.
+
 ## [2.0.8] - 2026-07-09
 
 First public release of the Fireclass suite's Next.js runtime, building on

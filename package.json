@@ -1,7 +1,7 @@
 {
   "name": "@dharayush7/fireclass-ssr",
-  "version": "2.0.8",
-  "description": "Type-safe Firestore models for Next.js (App Router): server-only firebase-admin models, a memoized admin singleton, and an RSC serialization bridge. The Next.js runtime of the Fireclass suite.",
+  "version": "2.0.9",
+  "description": "Type-safe Firestore ODM for Next.js App Router with Firebase Admin, server-only models, memoized initialization, Server Actions, and RSC serialization.",
   "license": "MIT",
   "author": {
     "name": "Ayush Dhar",
@@ -12,24 +12,40 @@
     "type": "git",
     "url": "git+https://github.com/dharayush7/fireclass-ssr.git"
   },
-  "homepage": "https://fireclass.ayushdhar.com",
+  "homepage": "https://fireclass.ayushdhar.com/docs/api/ssr",
   "bugs": {
     "url": "https://github.com/dharayush7/fireclass-ssr/issues"
   },
   "keywords": [
+    "fireclass",
     "firestore",
     "firebase",
     "firebase-admin",
+    "firestore-orm",
+    "firebase-orm",
+    "typescript-orm",
+    "odm",
+    "object-document-mapper",
+    "firestore-model",
+    "typed-firestore",
+    "firestore-typescript",
     "nextjs",
-    "next",
+    "next-js",
+    "app-router",
     "rsc",
+    "react-server-components",
     "server-components",
     "server-actions",
     "ssr",
+    "server-only",
+    "serverless",
+    "vercel",
     "orm",
     "typescript",
     "type-safe",
-    "fireclass"
+    "validation",
+    "query-builder",
+    "serialization"
   ],
   "type": "module",
   "main": "./dist/index.cjs",
@@ -48,7 +64,11 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "RELEASE_NOTES.md",
+    "LICENSE"
   ],
   "sideEffects": false,
   "scripts": {
